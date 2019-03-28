@@ -5,7 +5,7 @@ https://legacy-oauth.cloud.adobe.io
 
 Adobe Id:
 
-**Username :** summit2019l726@gmail.com
+**Username :** summitl726@adobe.com
 
 **Password:** SummitLab2019
 
