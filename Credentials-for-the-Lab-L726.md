@@ -15,6 +15,10 @@ For Experience Cloud
 Access the below URL
 https://summit2019l726.experiencecloud.adobe.com
 
-**Username:** L726+**XX**@adobeeventlab.com _(Replace XX with the number on your Monitor)_
+(Replace XX with the number on your Monitor)
+
+**Username:** L726+**XX**@adobeeventlab.com _ Example : If your number is 04 then username is  L726+**04**@adobeeventlab.com
 
 **Password:** Adobe2019!
+
+
